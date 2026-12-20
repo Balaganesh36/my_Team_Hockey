@@ -1,5 +1,5 @@
 name: my_app_6
-description: "A new Flutter project."
+description: "HOCKEY INTELLIGENCE — Train Smarter. Play Stronger. Think Like a Champion."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -31,18 +31,10 @@ dependencies:
   flutter:
     sdk: flutter
   google_fonts: ^8.1.0
-  video_player: ^2.8.1
-  youtube_player_flutter: ^9.1.1
-  chewie: ^1.4.0
-  url_launcher: ^6.3.0
   shared_preferences: ^2.2.2
   image_picker: ^1.1.0
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   flutter_animate: ^4.5.2
-  rive: ^0.14.11
-  haptic_feedback: ^0.6.5
 
 dev_dependencies:
   flutter_test:
@@ -72,6 +64,8 @@ flutter:
     - assets/images/download.jpeg
     - assets/images/download (1) - Copy.jpeg
     - assets/images/0d449779-543a-45dd-8917-2851183908a4.jpg
+    - assets/images/9fa21978d9e1a8a4ac1e7fadf23b3027.jpg
+    - assets/images/close-up-vintage-field-hockey-stick-textured-ball-lush-green-grass-ai-generated-close-up-vintage-field-hockey-390696981.webp
     - assets/images/summer-olympic-spotlight-field-hockey-players-engage-fierce-face-off-penalty-corner-seen-up-close-359950061.webp
     - assets/images/WhatsApp Image 2025-07-24 at 11.42.00_a0176393.jpg
     - assets/images/WhatsApp Image 2025-07-24 at 11.52.53_072bebbe.jpg
@@ -92,7 +86,6 @@ flutter:
     - assets/images/WhatsApp Image 2025-07-24 at 12.46.09_9c078f15.jpg
     - assets/images/WhatsApp Image 2025-07-24 at 21.14.55_93f5b580.jpg
     - assets/images/images.jpeg
-    - assets/videos/assetsvideoshighlights.mp4_.mp4
 
 
   # An image asset can refer to one or more resolution-specific "variants", see
